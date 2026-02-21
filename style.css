@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #1a2a32;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 10px;
+}
+
+.game-container {
+    background: #2c3e50;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    max-width: 500px;
+    width: 100%;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.score {
+    background: #1a2a32;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#restart {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#restart:active {
+    background: #c0392b;
+    transform: scale(0.95);
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #1a2a32;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    touch-action: none;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.control-row {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.control-btn {
+    width: 70px;
+    height: 70px;
+    background: #34495e;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #1a2a32;
+    transition: all 0.1s;
+    touch-action: manipulation;
+}
+
+.control-btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #1a2a32;
+}
+
+.instructions {
+    text-align: center;
+    color: #95a5a6;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+@media (max-width: 400px) {
+    .control-btn {
+        width: 60px;
+        height: 60px;
+        font-size: 1.8rem;
+    }
+    
+    .game-container {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 350px) {
+    .control-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Змейка для мобильных</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="score">Счет: <span id="score">0</span></div>
+            <button id="restart">↻</button>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="controls">
+            <div class="control-row">
+                <button class="control-btn" id="btn-up">▲</button>
+            </div>
+            <div class="control-row">
+                <button class="control-btn" id="btn-left">◀</button>
+                <button class="control-btn" id="btn-down">▼</button>
+                <button class="control-btn" id="btn-right">▶</button>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            Проведите пальцем по экрану или используйте кнопки
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
